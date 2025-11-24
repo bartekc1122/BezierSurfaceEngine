@@ -1,0 +1,28 @@
+## Visual Studio Build files
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio Cache/Options
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Temporary files
+*.log
+*.tmp
+*.cache
+
+## Visual Studio Code (opcjonalnie, jeśli używasz)
+.vscode/
+
+## Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## NuGet Packages (jeśli nie chcesz trzymać paczek w repo)
+*.nupkg
+packages/
+!packages/build/
